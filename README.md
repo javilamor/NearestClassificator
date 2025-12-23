@@ -1,0 +1,2 @@
+# NearestClassificator
+Nearest Centroid Classifier
